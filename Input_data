@@ -1,0 +1,110 @@
+\begin{table}[h!]
+\centering
+\caption{Medical Supply Collection and Delivery Points from Bankura Sammilani Medical College}
+\label{tab:locations}
+\begin{tabular}{l l l l}
+\hline
+\textbf{Node ID} & \textbf{Location Name} & \textbf{Latitude (°)} & \textbf{Longitude (°)} \\
+\hline
+0 & Bankura Sammilani Medical College (Depot) & 23.2321 & 87.0710 \\
+1 & Indpur Rural Hospital & 23.1954 & 87.0263 \\
+2 & Bishnupur Subdivisional Hospital & 23.0731 & 87.3198 \\
+3 & Sonamukhi Rural Hospital & 23.3054 & 87.4135 \\
+4 & Onda Rural Hospital & 23.0467 & 87.0942 \\
+5 & Patrasayer Rural Hospital & 23.1835 & 87.5483 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\begin{table}[h!]
+\centering
+\caption{Euclidean Distance Matrix between Medical Locations}
+\label{tab:distance_matrix}
+\begin{tabular}{c c c c c c c}
+\hline
+ & \textbf{0} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} \\
+\hline
+0 & 0 & 9.2 & 32.5 & 28.1 & 21.4 & 51.2 \\
+1 & 9.2 & 0 & 28.3 & 35.7 & 16.9 & 45.0 \\
+2 & 32.5 & 28.3 & 0 & 24.5 & 38.9 & 22.1 \\
+3 & 28.1 & 35.7 & 24.5 & 0 & 40.8 & 18.6 \\
+4 & 21.4 & 16.9 & 38.9 & 40.8 & 0 & 44.3 \\
+5 & 51.2 & 45.0 & 22.1 & 18.6 & 44.3 & 0 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\begin{table}[h!]
+\centering
+\caption{Medical Supply Demand at Each Location}
+\label{tab:demand}
+\begin{tabular}{l c c}
+\hline
+\textbf{Node ID} & \textbf{Demand (Boxes)} & \textbf{Priority Level (1-High, 3-Low)} \\
+\hline
+1 & 25 & 1 \\
+2 & 18 & 2 \\
+3 & 30 & 1 \\
+4 & 12 & 3 \\
+5 & 22 & 2 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+
+\begin{table}[h!]
+\centering
+\caption{Vehicle Specifications for Medical Supply Routing}
+\label{tab:vehicles}
+\begin{tabular}{l c c c}
+\hline
+\textbf{Vehicle ID} & \textbf{Capacity (Boxes)} & \textbf{Fuel Efficiency (km/l)} & \textbf{Max Range (km)} \\
+\hline
+V1 & 60 & 12 & 200 \\
+V2 & 60 & 11 & 200 \\
+V3 & 50 & 13 & 180 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+
+
+\begin{table}[h!]
+\centering
+\caption{Service Time Windows for Each Location}
+\label{tab:time_windows}
+\begin{tabular}{l c c}
+\hline
+\textbf{Node ID} & \textbf{Opening Time (HH:MM)} & \textbf{Closing Time (HH:MM)} \\
+\hline
+1 & 09:00 & 11:30 \\
+2 & 09:15 & 12:00 \\
+3 & 10:00 & 12:30 \\
+4 & 09:30 & 11:45 \\
+5 & 10:15 & 13:00 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\begin{table}[h!]
+\centering
+\caption{Cost Structure for Routing Model}
+\label{tab:costs}
+\begin{tabular}{l c}
+\hline
+\textbf{Cost Parameter} & \textbf{Value} \\
+\hline
+Fuel Cost per km (INR) & 90 \\
+Driver Cost per hour (INR) & 200 \\
+Vehicle Maintenance Cost per km (INR) & 10 \\
+Penalty for Delay per Minute (INR) & 5 \\
+\hline
+\end{tabular}
+\end{table}
+
+
